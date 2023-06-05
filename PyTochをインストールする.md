@@ -4,6 +4,16 @@ Anaconda環境で、PyTochのインストール方法を示します。
 ## Anaconda
 [Linux版Anacondaのインストール](https://www.python.jp/install/anaconda/unix/install.html)
 
+インストールしたのに```conda: コマンドが見つかりません```と表示される場合。
+```vi ~/.bashrc```を実行し、以下を追記
+```
+export PATH="/home/issei/anaconda3/bin:$PATH"
+```
+以下で反映させる。
+```
+source ~/.bashrc
+```
+
 ## nvidia
 GPUの確認
 ```
