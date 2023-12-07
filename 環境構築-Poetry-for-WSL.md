@@ -24,7 +24,7 @@ $ sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev \
 libreadline-dev libsqlite3-dev llvm libncurses5-dev libncursesw5-dev \
 xz-utils tk-dev libffi-dev liblzma-dev python3-openssl
 ```
-※`python-openssl`が見つからない場合、`python3-openssl`を試してください。
+
 ## pyenvのインストール
 ```
 $ curl https://pyenv.run | bash
