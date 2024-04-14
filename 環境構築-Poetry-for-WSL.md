@@ -1,6 +1,11 @@
 # pyenvを使用してpython3.10の環境を構築する
 
 ## 環境設定の追加
+pyenvのインストール
+```
+curl https://pyenv.run | bash
+```
+
 以下のコマンドで```.bashrc```を開く。
 ```
 $ vi ~/.bashrc
